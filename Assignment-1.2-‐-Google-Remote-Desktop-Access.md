@@ -22,4 +22,4 @@ We will install the remote desktop installation file for debian with:
 
 Deliverable-1
 Provide a screenshot similar to the one below that shows your access (to Kali VM) through remotedesktop.google.com:
-<img width="898" height="523" alt="{99899FF2-671D-4A91-A3FC-A5457DD4C680}" src="https://github.com/user-attachments/assets/2586bcbc-30ad-4800-a8ed-2274ab4cff3f" />
+<img width="1920" height="522" alt="{28CD5179-4F93-49F1-9F57-A570C931D24C}" src="https://github.com/user-attachments/assets/eac95521-b4fd-4fd3-a295-9b603d959788" />
