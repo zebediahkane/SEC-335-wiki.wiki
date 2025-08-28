@@ -1,1 +1,2 @@
-Welcome to the SEC-335-wiki wiki!
+## SEC-335
+[[Assignment 1.2 ‐ Google Remote Desktop Access]]
