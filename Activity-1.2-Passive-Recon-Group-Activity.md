@@ -1,1 +1,0 @@
-Activity 1.2 Passive Recon Group Activity
