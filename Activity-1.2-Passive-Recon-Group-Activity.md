@@ -130,16 +130,23 @@ xcert.chat.beta.team:10.248.96.24
 Download Passive Recon_ Metagoofil and exiftool FA 2025.docx
 
 4. Explore Google Hacking resources such as (to see what additional information you can collect):
-
 https://www.exploit-db.com/google-hacking-database/
 
-Links to an external site.
+Could not find any info for Beta here
+<img width="1095" height="226" alt="image" src="https://github.com/user-attachments/assets/c5059de7-92a9-403d-955f-c048e7f0e628" />
 
 http://www.powersearchingwithgoogle.com/course/aps/skills
+Using google searches I found this info:
 
-Links to an external site.
+site:beta.team filetype:pdf
+https://www.beta.team/wp-content/uploads/2024/11/SN0001-Aircraft-Rescue-Firefighting.pdf - Does not open, can only be seen on Duckduckgo not google
+<img width="627" height="130" alt="image" src="https://github.com/user-attachments/assets/e0ab0529-8e37-4b92-8ef9-bc62366ed168" />
 
-What interesting stuff can you find about your organization?
+site:github.com "beta.team"
+I was able to find what looks like an old git repo for Beta’s website. 
+https://github.com/kybclark/beta.team/blob/gh-pages/index.md
+<img width="621" height="137" alt="image" src="https://github.com/user-attachments/assets/767acc93-ca7e-442d-963c-acc02e3f4275" />
+
 
 5. Compile notes for further recon
 
