@@ -1,5 +1,5 @@
 # SEC-335
-### Security, ethics, and incident response.
+### Welcome to the SEC-335 wiki!
 
 <hr>
 
