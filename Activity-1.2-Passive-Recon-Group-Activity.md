@@ -152,6 +152,17 @@ https://github.com/kybclark/beta.team/blob/gh-pages/index.md
 
 Networks to scan
 
+<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" id="docs-internal-guid-2080fcf4-7fff-9dcf-7fef-e8210da5d03f"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This info can be found by analysing the theHarvester data</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+IP | Connected Domains
+-- | --
+54.82.13.200 | App.beta.team grafanda.beta.team
+54.157.17.167 | Gitlab-scim-ri7a5q163u9u.beta.team gitlab-scim-jkek7uqg38gh.dev.beta.team
+18.239.199.94 | Mx.beta.team operate.beta.team
+108.138.246.43 | dev.mx.beta.team
+108.138.246.67 | dev.operate.beta.team
+
+</div><br />
+
 Systems to scan
 
 Data on applications
