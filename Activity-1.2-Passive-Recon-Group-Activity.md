@@ -167,6 +167,26 @@ Systems to scan
 
 Data on applications
 
+<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" id="docs-internal-guid-9b50e111-7fff-1f3b-01f6-dc9471ca5ce8"><span style="font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Beta.team uses the following tech stack:</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+Service | Tools Used
+-- | --
+CMS | HubSpot CMS Hub  WordPress
+Analytics | Google Analytics  HubSpot Analytics
+Blogs | WordPress
+Video players | Plyr
+Security | HSTS  Cloudflare Bot Management
+Font scripts | Font Awesome
+Miscellaneous | HTTP/3  Popper  Open Graph
+Programming languages | PHP
+CDN | Cloudflare  cdnjs  jQuery CDN  jsDelivr
+Marketing automation | HubSpot
+Databases | MySQL
+Tag managers | Google Tag Manager
+JavaScript libraries | jQuery  jQuery UI  Slick  core-js  Goober
+UI frameworks | Bootstrap
+
+</div>
+
 Data on security systems
 
 Individuals to target (social engineering)
