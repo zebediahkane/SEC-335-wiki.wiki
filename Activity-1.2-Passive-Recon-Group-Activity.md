@@ -190,3 +190,6 @@ UI frameworks | Bootstrap
 Data on security systems
 
 Individuals to target (social engineering)
+
+https://beta.team/team
+Dr. Martine Rothblatt is the director of Beta
