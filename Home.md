@@ -11,3 +11,19 @@
 
 
 ### Course Journal
+
+
+### Passive Reconnaissance and Tool Usage
+Passive reconnaissance is using Open-Source Intelligence (OSINT) and publicly available information. 
+
+Passive sources:
+ - Google Dorking - Offensive Security’s Google Hacking Database
+ - Shodan – Search engine for serversStep 1: Reconnaissance - Passive Reconnaissance Sources
+ - Domain Registration
+ - Domain Registration (contact names, addresses, nameserver info)
+ - IP Address Registration
+
+Passive Reconnaissance Tools
+ - TheHarvester
+ - Netcraft
+ - Metagoofil
