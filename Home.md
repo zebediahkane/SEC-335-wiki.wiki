@@ -2,15 +2,18 @@
 ### Welcome to the SEC-335 wiki!
 
 <hr>
+
 ### Course Assignments
 [[Assignment 1.1 - Rules of Engagement]]
 
 [[Assignment 1.2 ‐ Google Remote Desktop Access]]
 
 <hr>
+
 ### Course Journal
 
 <hr>
+
 ### Passive Reconnaissance and Tool Usage
 Passive reconnaissance is using Open-Source Intelligence (OSINT) and publicly available information. 
 
