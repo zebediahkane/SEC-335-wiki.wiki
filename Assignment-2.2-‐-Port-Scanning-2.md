@@ -32,5 +32,5 @@ Deliverable 8. Figure out how to run a version scan against only the ports expos
 I was able to scan against only exposed ports by adding the –open flag. I also added the -sV flag to get the version.
 
 Deliverable 9. Increase the output by running OS Detection, Version Detection, Script Scanning and traceroute against the exposed ports from your previous scan. Provide a screenshot showing your command and output similar to the one below. You will notice we have smb and netbios related information.
-<img width="854" height="496" alt="image" src="https://github.com/user-attachments/assets/3acaa7fb-691f-438c-a7b8-c21d2dbbe7e0" />
+<img width="858" height="837" alt="image" src="https://github.com/user-attachments/assets/c74a303c-a48c-4c85-84b3-f338cb3a57bc" />
 I was able to use this command to show the trace route, os detection, and version detection.
