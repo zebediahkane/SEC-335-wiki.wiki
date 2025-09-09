@@ -6,8 +6,12 @@ Nmap should always be run with sudo because it changes if not run with sudo.
 
 ### Flags
 -p [port or range] allows for a port to be scanned.
+
 -sV outputs the version
+
 -O OS detection
+
 -A provides more output
+
 
 
