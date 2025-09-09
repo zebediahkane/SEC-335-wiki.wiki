@@ -20,6 +20,8 @@
 
 [[Assignment 2.2 ‐ Port Scanning 2]]
 
+[[Class Activity 3.1 ‐ DNS Enumeration]]
+
 <hr>
 
 ### Course Journal
