@@ -28,8 +28,8 @@ Deliverable 7. Rescan ports 1-6000.  Provide a screenshot similar to the one bel
 Yes I was able to see the new ports. I had some trouble because at first I was changing the settings for only private network connections and I had to change the settings for guest as well.
 
 Deliverable 8. Figure out how to run a version scan against only the ports exposed above.  Provide a screenshot showing your nmap command and the output similar to the one below.
-<img width="628" height="264" alt="image" src="https://github.com/user-attachments/assets/9b47a73b-779b-4de1-b333-3f46bf1521c6" />
-I was able to scan against only exposed ports by adding the –open flag.
+<img width="779" height="290" alt="image" src="https://github.com/user-attachments/assets/bc2c4646-a6da-433b-b50a-d0ca284ba742" />
+I was able to scan against only exposed ports by adding the –open flag. I also added the -sV flag to get the version.
 
 Deliverable 9. Increase the output by running OS Detection, Version Detection, Script Scanning and traceroute against the exposed ports from your previous scan. Provide a screenshot showing your command and output similar to the one below. You will notice we have smb and netbios related information.
 <img width="854" height="496" alt="image" src="https://github.com/user-attachments/assets/3acaa7fb-691f-438c-a7b8-c21d2dbbe7e0" />
