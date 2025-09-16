@@ -21,6 +21,7 @@ Outputs in grepable format to dns-servers2.txt with -oG
 Scans the entire /24 subnet 10.0.5.0/24
 
 
+
 You can revers lookup too.
 
 sudo nmap -sL --dns-server 10.0.5.22 10.0.5.0/24
