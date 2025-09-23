@@ -24,6 +24,8 @@
 
 [[Assignment 3.2 ‐ DNS uses TCP and UDP]]
 
+[[Activity 4.1 ‐ Exploiting Cupcake]]
+
 <hr>
 
 ### Course Journal
