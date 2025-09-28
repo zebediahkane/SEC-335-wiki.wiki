@@ -26,6 +26,8 @@
 
 [[Activity 4.1 ‐ Exploiting Cupcake]]
 
+[[Lab 5.1: Password‐Guessing]]
+
 <hr>
 
 ### Course Journal
