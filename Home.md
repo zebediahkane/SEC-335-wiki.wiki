@@ -30,6 +30,8 @@
 
 [[Lab 5.1: Password‐Guessing]]
 
+[[Lab 6.1 Cracking Linux Passwords with JtR and Hashcat]]
+
 <hr>
 
 ### Course Journal
