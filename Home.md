@@ -34,6 +34,8 @@
 
 [[Lab 7.1 ‐ Exploiting Pippin]]
 
+[[Class Activity 8.1 ‐ Weevely]]
+
 <hr>
 
 ### Course Journal
