@@ -32,6 +32,8 @@
 
 [[Lab 6.1 Cracking Linux Passwords with JtR and Hashcat]]
 
+[[Lab 7.1 ‐ Exploiting Pippin]]
+
 <hr>
 
 ### Course Journal
