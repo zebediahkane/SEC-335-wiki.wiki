@@ -1,0 +1,22 @@
+*Deliverable 1. Provide a screenshot that shows the relevant tcp stream similar to the one below.  Create a capture filter on port 80 when you do so.*
+<img width="622" height="474" alt="image" src="https://github.com/user-attachments/assets/70878179-88ca-4a88-89b8-0836a9bdc095" />
+<img width="621" height="576" alt="image" src="https://github.com/user-attachments/assets/2ca3d55d-f9ec-4214-accc-0ed147867e53" />
+<img width="622" height="556" alt="image" src="https://github.com/user-attachments/assets/e92aa258-1f22-40ee-b54d-774ba34f8fb7" />
+I first tried to use ssh to print out the /etc/passwd but that was encrypted. I was able to get it to print out by using the simple-backdoor.php webshell. 
+
+*Deliverable 2. Investigate weevely (a tool in kali). Create a php agent that is uniquely named, upload the agent to pippin and carry on a session similar to the one shown in the screenshot.  Provide a screenshot of your session.*
+I had to follow these steps to get weevely to work on my system.
+https://medium.com/@hackmyth24/fixing-weevely-on-kali-linux-python-3-13-complete-guide-d3c76ddd476d
+<img width="512" height="67" alt="image" src="https://github.com/user-attachments/assets/21629de2-3339-46b9-938d-210a5dcbf877" />
+I generated the php file with weevely then used ftp to put it in the upload folder on the server. 
+<img width="623" height="386" alt="image" src="https://github.com/user-attachments/assets/9c218cbf-130b-4b95-8fb8-f6b0831cd2e9" />
+Then I got a connection to the server with weevely.
+
+*Deliverable 3. Provide a screenshot similar to the one below that displays the encoded tcp stream from a weevely dump of /etc/passwd. Make sure to use a capture filter of port 80, to limit traffic.*
+<img width="624" height="424" alt="image" src="https://github.com/user-attachments/assets/ff11bec6-be26-401a-91c2-724956c518aa" />
+<img width="619" height="544" alt="image" src="https://github.com/user-attachments/assets/dd381dd7-b696-4d0a-80ea-fb918d8dad4e" />
+<img width="624" height="553" alt="image" src="https://github.com/user-attachments/assets/cc2661c2-6a9f-411c-bea8-b25ff9f36956" />
+Now that I have connected using weevely the packets sent are now encrypted. 
+
+
+
