@@ -36,6 +36,8 @@
 
 [[Class Activity 8.1 ‐ Weevely]]
 
+[[Lab 9.2 ‐ Exploiting Gloin]]
+
 <hr>
 
 ### Course Journal
