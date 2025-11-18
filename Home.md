@@ -38,6 +38,8 @@
 
 [[Lab 9.2 ‐ Exploiting Gloin]]
 
+[[Lab 10.2 ‐ Exploiting Nancurinir]]
+
 <hr>
 
 ### Course Journal
